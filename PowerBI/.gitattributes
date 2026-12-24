@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+*.csv text eol=crlf
+*.md text eol=lf
+*.sql text eol=lf
+
+*.pbix binary
+*.pbix.pbix binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary

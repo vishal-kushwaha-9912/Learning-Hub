@@ -1,0 +1,44 @@
+# Power BI and Office temporary files
+~$*
+*.tmp
+*.temp
+*.bak
+*.laccdb
+*.ldb
+
+# Power BI cache and local refresh artifacts
+.pbi/
+**/.pbi/
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Visual Studio Code
+.vscode/
+.history/
+*.code-workspace
+
+# Environment and secrets
+.env
+.env.*
+*.env
+*.pfx
+*.pem
+*.key
+
+# Python artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and operating-system artifacts
+dist/
+build/
+*.log
+.DS_Store

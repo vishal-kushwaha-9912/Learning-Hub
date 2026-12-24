@@ -7,6 +7,3 @@
 [submodule "C/C-language-"]
 	path = C/C-language-
 	url = https://github.com/vishal-kushwaha-9912/C-language-.git
-[submodule "C+/C-language-"]
-	path = C+/C-language-
-	url = https://github.com/vishal-kushwaha-9912/C-language-.git
